@@ -78,15 +78,6 @@ Buka `http://localhost:3000`. Saat pertama kali dijalankan, **Setup Wizard** aka
 
 ---
 
-## Environment Variables (`.env.local`)
-
-| Variable | Default | Deskripsi |
-| :--- | :--- | :--- |
-| `VITE_DEFAULT_SHEET_URL` | `""` | Opsional. URL Google Apps Script bawaan untuk deployment tim/perusahaan tertentu. |
-| `VITE_DEMO_MODE` | `false` | Set `"true"` untuk menampilkan tombol **Coba Mode Demo** (cocok untuk live demo portofolio). |
-
----
-
 ## Deploy ke Vercel / Netlify
 
 Repositori ini sudah dilengkapi dengan [`vercel.json`](vercel.json) dan workflow CI GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)).
