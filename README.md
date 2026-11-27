@@ -1,6 +1,11 @@
 # QuickDocs WebApp
 
-> **Open-Source Instant Business Document Generator & Tax Calculator** — *"Bisa Berjalan Kapanpun, Dimanapun, dan Oleh Siapapun."*
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-F43F85?style=for-the-badge&logo=vercel&logoColor=white)](https://quickdocs-app.vercel.app/)
+[![CI](https://img.shields.io/github/actions/workflow/status/dzulfqrr/QUICKDOCS-APP/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/dzulfqrr/QUICKDOCS-APP/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge)](LICENSE)
+
+> **Open-Source Instant Business Document Generator & Tax Calculator** — *"Bisa Berjalan Kapanpun, Dimanapun, dan Oleh Siapapun."*  
+> **Live Demo:** https://quickdocs-app.vercel.app/
 
 QuickDocs adalah aplikasi web operasional taktis (kontinjensi) berbasis **React + TypeScript + Tailwind CSS** untuk menerbitkan dokumen administrasi & komersial resmi secara instan (**SPH, PO, Delivery Order, Invoice, Kwitansi, dan Tanda Terima**) lengkap dengan kalkulator pajak Indonesia, tanda tangan QR/Barcode digital, ekspor **PDF A4** & **Word (`.docx`)**, serta sinkronisasi gratis menggunakan **Google Sheets** sebagai database cloud tanpa server berbayar.
 
